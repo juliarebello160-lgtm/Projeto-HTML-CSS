@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./cadastro-style.css">
+    <title>Cadastro</title>
+</head>
+<body class="body">
+
+    <img class="logo" src="../Logo TT (Grande).svg" alt="logo">
+
+    <main class="cadastro-container">
+        <h1><b>Cadastro</b></h1>
+        <form class="cadastro-form">
+
+            <div class="input-group">
+                <label for="user">Nome</label>
+                <input type="text" id="user" name="name" placeholder="nome de usuário" />
+            </div>
+
+            <div class="input-group">
+                <label for="email">E-mail</label>
+                <input type="text" id="email" name="email" required placeholder="example@email.com">
+            </div>
+
+            <div class="input-group">
+                <label for="date of birth">Data de nascimento</label>
+                <input type="date" id="nascimento" name="Data de nascimento">
+            </div>
+
+            <div class="input-group">
+                <label for="password">Senha</label>
+                <input type="password" id="password" name="password" placeholder="•••••••••" />
+                <img class="show-icon" src="../home/Vector.png" alt="Mostrar senha">
+            </div>
+
+            <div class="input-group">
+                <label for="confirm-password">Confirmar senha</label>
+                <input type="password" id="confirm-password" name="confirm-password" placeholder="•••••••••"/>
+                <img class="show-icon" src="../home/Vector.png" alt="Mostrar senha">
+            </div>
+
+            <div class="terms-group">
+                <input type="checkbox" id="termos" name="termos" value=" " />
+
+                <label for="termos">Li e estou de acordo com os <a href="termos">Termos</a> e <a href="Condições de uso">Condições de uso </a> </label>
+            </div>
+            
+            <a href="../home/home.html" class="button-submit"><button type="button" class="button-submit"><b>Cadastrar</b></button></a>
+
+            <p class="login-redirect">
+                <a href="../página de login/login.html"><b>Fazer login</b></a>
+            </p>
+        </form>
+    </main>
+</body>
+</html>

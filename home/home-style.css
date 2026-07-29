@@ -1,0 +1,263 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  color: #ffffff;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  margin: 0;
+  background-color: #181b24;
+}
+
+body input {
+  background: #484848;
+  border: #484848;
+  width: 670px;
+  height: 35px;
+  border-radius: 25px;
+  opacity: 0.2;
+  left: 11px;
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.menu {
+  background: #14161d;
+  display: flex;
+  align-items: start;
+  gap: 4rem;
+  padding-bottom: 1rem;
+  padding-top: 1rem;
+  margin-bottom: 2rem;
+  padding-left: clamp(0.5rem, 3vw, 2rem);
+  & .logo {
+    align-self: flex-start;
+  }
+}
+
+.menu div {
+  position: relative;
+  width: 100%;
+  max-width: 670px;
+  height: 35px;
+  align-self: center;
+  display: flex;
+  align-items: center;
+  background-color: rgba(72, 72, 72, 0.2);
+  border-radius: 25px;
+  & p {
+    margin-left: 1rem;
+    margin-top: 1.3rem;
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.5);
+  }
+  & .show-icon {
+    opacity: 100%;
+    margin-left: auto;
+    margin-right: 1.5rem;
+  }
+}
+
+.content-container {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  gap: 4rem;
+  padding-left: clamp(0.5rem, 3vw, 2rem);
+}
+
+.icons {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-basis: 60px;
+  gap: 1rem;
+}
+
+.body-container {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  flex: 1 1 670px;
+  max-width: 100%;
+  gap: 4rem;
+}
+
+.posts-container {
+  width: 100%;
+  max-width: 670px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.criar-post {
+  position: relative;
+  border: #484848;
+  border-style: solid;
+  border-radius: 0.7rem;
+  border-width: 1px;
+  min-height: 125px;
+  width: 100%;
+}
+
+.criar-post-texto {
+  display: block;
+  position: absolute;
+  inset-inline-start: 1.5rem;
+  font-size: 15px;
+}
+
+.button-submit {
+  position: absolute;
+  inset-inline-end: 1.5rem;
+  inset-block-end: 0.3rem;
+  border-radius: 10px;
+  padding: 10px 25px;
+  background-color: #22a2f2;
+  font-size: 12px;
+  & b {
+    color: #000000;
+  }
+}
+
+.post-images {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  display: flex;
+  place-items: center;
+  gap: 0.5rem;
+}
+
+.post-images img {
+  outline: none;
+}
+
+.post {
+  border: #484848;
+  border-style: solid;
+  border-radius: 0.7rem;
+  padding: 2rem 4rem;
+  border-width: 1px;
+  display: flex;
+  flex-direction: column;
+}
+
+.post-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: clamp(0.25rem, 1.5vw, 0.75rem);
+}
+
+.post-details img {
+  width: clamp(25px, 6vw, 56px);
+  height: auto;
+  object-fit: contain;
+}
+
+.post-details .user-image {
+  width: clamp(40px, 8vw, 64px);
+  height: clamp(40px, 8vw, 64px);
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.conversas {
+  margin-left: auto;
+}
+
+.recommendations-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  max-width: 280px;
+}
+
+.suggestion-title {
+  font-size: 1.5rem;
+}
+
+.users-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 280px;
+  gap: 1rem;
+}
+
+.user-suggestion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  & img {
+    margin-right: 0.5rem;
+  }
+}
+
+.adicionar {
+  margin-left: auto;
+  color: #22a2f2;
+  background-color: #222222;
+  border-radius: 15px;
+  height: 2rem;
+  width: 5rem;
+
+  display: grid;
+  place-items: center;
+
+  margin-top: 0;
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+@media (width < 1100px) {
+  .content-container {
+    flex-direction: column-reverse;
+    align-items: center;
+    padding-inline: 1rem;
+  }
+
+  .body-container {
+    flex-direction: column-reverse;
+    align-items: center;
+    width: 100%;
+  }
+
+  .icons {
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .recommendations-container {
+    align-items: center;
+    width: 100%;
+    max-width: 670px;
+  }
+
+  .users-container {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .user-suggestion {
+    flex-direction: column;
+  }
+
+  .adicionar {
+    display: none;
+  }
+}
